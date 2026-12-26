@@ -64,7 +64,11 @@ The `gemini-extension.json` manifest in this repository connects all three serve
 ## Listings and proof
 
 - Official MCP Registry: `io.github.ashfaqahmadakashm/guest-posting-sites`, `io.github.ashfaqahmadakashm/yambroz-jobs`, `io.github.ashfaqahmadakashm/yambroz-free-tools`
-- Glama (ownership verified): https://glama.ai/mcp/connectors/dev.workers.ashfaqahmadakashm.guest-posting-sites-mcp/guest-posting-sites
+- Glama (ownership verified):
+  - [![Guest Posting Sites MCP connector](https://glama.ai/mcp/connectors/dev.workers.ashfaqahmadakashm.guest-posting-sites-mcp/guest-posting-sites/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.ashfaqahmadakashm.guest-posting-sites-mcp/guest-posting-sites)
+  - [![Yambroz Jobs MCP connector](https://glama.ai/mcp/connectors/dev.workers.ashfaqahmadakashm.yambroz-jobs-mcp/yambroz-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.ashfaqahmadakashm.yambroz-jobs-mcp/yambroz-jobs)
+  - [![Yambroz Free Tools MCP connector](https://glama.ai/mcp/connectors/dev.workers.ashfaqahmadakashm.yambroz-free-tools-mcp/yambroz-free-tools/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.ashfaqahmadakashm.yambroz-free-tools-mcp/yambroz-free-tools)
+- Claude Code Marketplace: [Guest Posting Sites on Claude Code Marketplace](https://www.claudemarketplace.net/mcp/guest-posting-sites)
 - Listings and integrations page: https://guestposting-yambroz.pages.dev/verified/
 
 ## Privacy and safety
